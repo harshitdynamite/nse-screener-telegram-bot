@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Logs / runtime output
+logs/
+*.log
+
+# NSE library cookie/cache downloads
+*.json
+cookies/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
